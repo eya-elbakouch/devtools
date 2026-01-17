@@ -68,3 +68,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+### devtools remarque
+J’ai utilisé React Developer Tools pour inspecter les composants, vérifier les props et le state, identifier les erreurs de mise à jour de l’état et corriger le comportement inattendu de l’application
